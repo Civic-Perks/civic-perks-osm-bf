@@ -4,8 +4,9 @@ The named places and the cities of **Burkina Faso** (BF), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 13,745 places in 2 part(s) of this repository
-- 15,584 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 45,903 places in 4 part(s) of this repository
+- 15,605 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 3,219 transport stops and 135 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **9 cities**, **217 towns** and 15,358 smaller settlements, 15,584 rows in all:
+The cities and towns this repository names — **9 cities**, **217 towns** and 15,379 smaller settlements, 15,605 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -114,7 +115,7 @@ The cities and towns this repository names — **9 cities**, **217 towns** and 1
 | Kindi | town | 12.4370 | -2.0370 |
 | Kinkirsgogo | town | 11.8362 | -1.7460 |
 | Kokologo | town | 12.1934 | -1.8752 |
-| Kologh-Naba | town | 12.3834 | -1.5459 |
+| Kologh-Naba | town | 12.3823 | -1.5429 |
 | Kombissiri | town | 12.0668 | -1.3352 |
 | Kona | town | 12.0646 | -3.4255 |
 | Kongoba | town | 12.0014 | -3.2856 |
@@ -124,7 +125,7 @@ The cities and towns this repository names — **9 cities**, **217 towns** and 1
 | Korsimoro | town | 12.8257 | -1.0664 |
 | Kotedougou | town | 11.2024 | -4.1338 |
 | Koti | town | 11.3926 | -3.0558 |
-| Kotoura | town | 10.9686 | -5.2727 |
+| Kotoura | town | 10.9678 | -5.2735 |
 | Kouana | town | 11.1760 | -5.1001 |
 | Koubri | town | 12.1871 | -1.4005 |
 | Kougri | town | 12.3763 | -1.0773 |
@@ -136,7 +137,7 @@ The cities and towns this repository names — **9 cities**, **217 towns** and 1
 | Kouéré | town | 10.4671 | -4.0015 |
 | Kyon | town | 12.2826 | -2.5752 |
 | Lankoué | town | 13.2474 | -2.5844 |
-| Larlé | town | 12.3738 | -1.5415 |
+| Larlé | town | 12.3741 | -1.5412 |
 | Loropéni | town | 10.2988 | -3.5294 |
 | Léo | town | 11.0971 | -2.1048 |
 | Lézotenga | town | 12.0538 | -0.1555 |
@@ -150,7 +151,7 @@ The cities and towns this repository names — **9 cities**, **217 towns** and 1
 | Nandiala | town | 12.3301 | -2.1708 |
 | Nanoro | town | 12.6871 | -2.1960 |
 | Natiaboani | town | 11.7034 | 0.5054 |
-| Ngorguerla | town | 11.9332 | -5.1247 |
+| Ngorguerla | town | 11.9336 | -5.1241 |
 | Niangoloko | town | 10.2822 | -4.9167 |
 | Niankorodougou | town | 10.4547 | -5.3025 |
 | Ninigui | town | 13.8894 | -2.3637 |
@@ -193,7 +194,7 @@ The cities and towns this repository names — **9 cities**, **217 towns** and 1
 | Sapouy | town | 11.5533 | -1.7689 |
 | Satiri | town | 11.4352 | -4.0376 |
 | Sebba | town | 13.4417 | 0.5264 |
-| Seguere | town | 11.5267 | -4.3951 |
+| Seguere | town | 11.5262 | -4.3952 |
 | Serekeni | town | 11.1463 | -5.0125 |
 | Siby | town | 11.8563 | -2.9745 |
 | Sidéradougou | town | 10.6757 | -4.2575 |

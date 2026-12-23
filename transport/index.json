@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BF",
+  "name": "Burkina Faso"
+ },
+ "at": "2026-12-23T10:04:34Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3219,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 3219,
+   "bytes": 374645,
+   "south": 9.5131,
+   "north": 14.0342
+  }
+ ],
+ "bytes": 374645,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 135,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 135,
+    "bytes": 115871
+   }
+  ],
+  "bytes": 115871,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":-1.17,"north":12.35,"east":-1.16},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1200593168",12.34675,-1.16209,"","amenity/drinking_water"],["node/11132024746",12.34733,-1.16488,"","amenity/drinking_water"]]}
